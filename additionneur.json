@@ -1,0 +1,53 @@
+{
+  "inputs": [
+    "a",
+    "b",
+    "cin"
+  ],
+  "gates": [
+    {
+      "id": "g1",
+      "type": "XOR",
+      "in": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "XOR",
+      "in": [
+        "g1",
+        "cin"
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "AND",
+      "in": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "g4",
+      "type": "AND",
+      "in": [
+        "cin",
+        "g1"
+      ]
+    },
+    {
+      "id": "g5",
+      "type": "OR",
+      "in": [
+        "g3",
+        "g4"
+      ]
+    }
+  ],
+  "outputs": {
+    "s": "g2",
+    "cout": "g5"
+  }
+}

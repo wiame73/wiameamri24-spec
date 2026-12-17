@@ -1,0 +1,76 @@
+{
+ "projet": "p02",
+ "etudiant": {
+  "prenom": "AMRI",
+  "nom": "WIAME",
+  "debut": "2026-11-30T12:01:09.958Z"
+ },
+ "essais": [
+  {
+   "t": "2026-11-30T12:04:28.713Z",
+   "type": "essai",
+   "defi": "p1.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:07:00.209Z",
+   "type": "essai",
+   "defi": "p1.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:08:54.556Z",
+   "type": "essai",
+   "defi": "p1.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:09:34.818Z",
+   "type": "essai",
+   "defi": "p1.c4",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:12:50.674Z",
+   "type": "essai",
+   "defi": "p2.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:15:34.878Z",
+   "type": "essai",
+   "defi": "p2.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:16:46.059Z",
+   "type": "essai",
+   "defi": "p2.c3",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:17:13.185Z",
+   "type": "essai",
+   "defi": "p2.c4",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:18:29.448Z",
+   "type": "essai",
+   "defi": "p3.c1",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:19:01.662Z",
+   "type": "essai",
+   "defi": "p3.c2",
+   "ok": true
+  },
+  {
+   "t": "2026-11-30T12:23:05.767Z",
+   "type": "essai",
+   "defi": "p3.c3",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "inputs": [
+    "cmsb",
+    "cout",
+    "msb"
+  ],
+  "gates": [
+    {
+      "id": "g1",
+      "type": "XOR",
+      "in": [
+        "cmsb",
+        "cout"
+      ]
+    }
+  ],
+  "outputs": {
+    "V": "g1",
+    "C": "cout",
+    "N": "msb"
+  }
+}
